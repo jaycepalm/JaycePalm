@@ -1,11 +1,5 @@
 # Jayce Palm
 
-**MS Business Analytics | University of Notre Dame '27**
-
-I'm a graduate student at the University of Notre Dame's Mendoza College of Business specializing in Advanced Artificial Intelligence, with an undergraduate background in finance and accounting.
-
-I'm passionate about applying machine learning, data analytics, and technology to solve real-world problems at the intersection of business and technology.
-
 ## Projects
 
 ### [JP Poll](https://github.com/jaycepalm/JP_Poll)
