@@ -1,27 +1,36 @@
 # Jayce Palm
 
-MS in Business Analytics | University of Notre Dame, Class of 2027
+**MS Business Analytics | University of Notre Dame '27**
 
-I'm a graduate student at the Mendoza College of Business specializing in Advanced Artificial Intelligence, with an undergraduate background in finance and accounting.
+I'm a graduate student at the University of Notre Dame's Mendoza College of Business specializing in Advanced Artificial Intelligence, with an undergraduate background in finance and accounting.
 
-I enjoy applying machine learning, data analytics, and technology to solve real-world problems.
+I'm passionate about applying machine learning, data analytics, and technology to solve real-world problems at the intersection of business and technology.
 
 ## Projects
 
-### Lucky Bus, Solved (in progress)
-An end-to-end machine learning project designed to eliminate the guesswork of catching my bus through automated data collection, geospatial analytics, and real-time arrival predictions.
+### [JP Poll](https://github.com/jaycepalm/JP_Poll)
 
-### JP Poll
-A machine learning model designed to objectively predict College Football Playoff rankings using historical performance data and advanced football analytics.
+An XGBoost-powered machine learning model designed to objectively predict College Football Playoff rankings using historical performance data and advanced football analytics.
+
+### [Lucky Bus, Solved.](https://github.com/jaycepalm/Lucky_Bus_Solved)
+
+*In Development*
+
+An end-to-end machine learning project designed to eliminate the guesswork of catching my bus (the Lucky Bus) through automated data collection, geospatial analytics, and real-time arrival predictions. Currently developing an interactive interface to bring the predictive model to riders.
 
 ## Technical Skills
 
 - **Programming:** Python, R, SQL
-- **Machine Learning:** XGBoost, Scikit-learn, Predictive Analytics
+- **Machine Learning:** XGBoost, Scikit-learn, Predictive Modeling
+- **Data Analytics:** Pandas, NumPy, Time Series Forecasting, Statistical Analysis
 - **Data Visualization:** Tableau, Matplotlib, Seaborn
-- **Cloud Computing:** AWS
+- **Cloud Computing:** Amazon Web Services (AWS)
 
 ## Education
 
-- **University of Notre Dame** — MS Business Analytics, 2027
-- **Whitworth University** — BBA Finance & Accounting, 2026
+**University of Notre Dame | Mendoza College of Business**
+- Master of Science in Business Analytics, 2027
+- Concentration in Advanced Artificial Intelligence
+
+**Whitworth University**
+- Bachelor of Business Administration in Finance and Accounting, 2026
