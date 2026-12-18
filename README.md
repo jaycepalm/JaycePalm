@@ -30,7 +30,8 @@ An end-to-end machine learning project designed to eliminate the guesswork of ca
 
 **University of Notre Dame | Mendoza College of Business**
 - Master of Science in Business Analytics, 2027
-- Concentration in Advanced Artificial Intelligence
+- Concentration in Applied Artificial Intelligence
 
 **Whitworth University**
-- Bachelor of Business Administration in Finance and Accounting, 2026
+- Bachelor of Business Administration, 2026
+- Dual Concentrations in Finance and Accounting
