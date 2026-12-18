@@ -6,7 +6,7 @@ I'm a graduate student at the Mendoza College of Business specializing in Advanc
 
 I enjoy applying machine learning, data analytics, and technology to solve real-world problems.
 
-## Featured Projects
+## Projects
 
 ### Lucky Bus, Solved (in progress)
 An end-to-end machine learning project designed to eliminate the guesswork of catching my bus through automated data collection, geospatial analytics, and real-time arrival predictions.
