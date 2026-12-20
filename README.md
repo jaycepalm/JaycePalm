@@ -1,6 +1,3 @@
-
-# Jayce Palm
-
 ## Check Out My Newest Project
 
 A regressive approach to a common transportation problem.
