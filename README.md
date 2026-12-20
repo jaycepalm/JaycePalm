@@ -5,9 +5,9 @@
 
 ### [Lucky Bus, Solved.](https://github.com/jaycepalm/Lucky_Bus_Solved)
 
-An end-to-end machine learning project designed to eliminate the guesswork of catching my bus (the Lucky Bus) through automated cloud-based data collection, geospatial analytics, and XGBoost regression. The trained model is integrated into an interactive web application featuring real-time arrival predictions and trip planning.
+[![Lucky Bus Desktop Interface](https://raw.githubusercontent.com/jaycepalm/Lucky_Bus_Solved/main/images/desktop-ui.png)](https://lucky-bus.duckdns.org/)
 
-[Explore the live application](https://lucky-bus.duckdns.org/).
+[Explore my regressive approach to a common transportation problem. (web UI)](https://lucky-bus.duckdns.org/).
 
 ## Technical Skills
 
