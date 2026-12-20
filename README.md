@@ -1,16 +1,13 @@
+
 # Jayce Palm
 
-## Projects
-
-### [JP Poll](https://github.com/jaycepalm/JP_Poll)
-
-An XGBoost-powered machine learning model designed to objectively predict College Football Playoff rankings using historical performance data and advanced football analytics.
+## Check Out My Newest Project
 
 ### [Lucky Bus, Solved.](https://github.com/jaycepalm/Lucky_Bus_Solved)
 
-*In Development*
+An end-to-end machine learning project designed to eliminate the guesswork of catching my bus (the Lucky Bus) through automated cloud-based data collection, geospatial analytics, and XGBoost regression. The trained model is integrated into an interactive web application featuring real-time arrival predictions and trip planning.
 
-An end-to-end machine learning project designed to eliminate the guesswork of catching my bus (the Lucky Bus) through automated data collection, geospatial analytics, and real-time arrival predictions. Currently developing an interactive interface to bring the predictive model to riders.
+[Explore the live application](https://lucky-bus.duckdns.org/).
 
 ## Technical Skills
 
