@@ -15,7 +15,7 @@ A regressive approach to a common transportation problem.
 
 ## Education
 
-**University of Notre Dame | Mendoza College of Business**
+**University of Notre Dame**
 - Master of Science in Business Analytics, 2027
 - Concentration in Applied Artificial Intelligence
 
