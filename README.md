@@ -3,8 +3,6 @@
 
 ## Check Out My Newest Project
 
-### [Lucky Bus, Solved.](https://github.com/jaycepalm/Lucky_Bus_Solved)
-
 A regressive approach to a common transportation problem.
 
 [![Lucky Bus Desktop Interface](https://raw.githubusercontent.com/jaycepalm/Lucky_Bus_Solved/main/images/desktop-ui.png)](https://lucky-bus.duckdns.org/)
